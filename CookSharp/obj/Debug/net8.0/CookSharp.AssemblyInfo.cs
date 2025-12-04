@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CookSharp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1557af1695aaf4d72ddea2ec2caa3b69ab679b65")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+04d0b11534b0d16854da69da29581a820a427195")]
 [assembly: System.Reflection.AssemblyProductAttribute("CookSharp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CookSharp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
