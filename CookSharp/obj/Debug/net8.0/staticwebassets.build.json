@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "OWDyMcejaJFTJUpzAfcmDdEvqPGTdzrsu215ecP3NRw=",
+  "Hash": "/8d8NyFEaTtskQPxXEPh1ytF548YodRxAMqZuOyzcr8=",
   "Source": "CookSharp",
   "BasePath": "_content/CookSharp",
   "Mode": "Default",
@@ -91,6 +91,25 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot/favicon.ico"
+    },
+    {
+      "Identity": "/workspaces/Project-CookSharp/CookSharp/wwwroot/images/cooksharp.png",
+      "SourceId": "CookSharp",
+      "SourceType": "Discovered",
+      "ContentRoot": "/workspaces/Project-CookSharp/CookSharp/wwwroot/",
+      "BasePath": "_content/CookSharp",
+      "RelativePath": "images/cooksharp.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/images/cooksharp.png"
     },
     {
       "Identity": "/workspaces/Project-CookSharp/CookSharp/wwwroot/js/site.js",

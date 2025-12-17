@@ -47,3 +47,29 @@ button.accept-policy[b-gy23vwc3kr] {
   white-space: nowrap;
   line-height: 60px;
 }
+
+/* CookSharp custom theme */
+.bg-cooksharp[b-gy23vwc3kr] {
+  background-color: #dc1e1e;
+}
+
+.navbar-dark .navbar-brand[b-gy23vwc3kr],
+.navbar-dark .nav-link[b-gy23vwc3kr] {
+  color: #fff;
+}
+
+.navbar-dark .nav-link:hover[b-gy23vwc3kr] {
+  color: #FFD700;
+}
+
+footer[b-gy23vwc3kr] {
+  background-color: #04bc29a8;
+  color: #fff;
+  padding: 1rem;
+  text-align: center;
+}
+
+footer a[b-gy23vwc3kr] {
+  color: #FFD700;
+}
+

@@ -13,6 +13,10 @@
       "PackagePath": "staticwebassets/favicon.ico"
     },
     {
+      "Id": "/workspaces/Project-CookSharp/CookSharp/wwwroot/images/cooksharp.png",
+      "PackagePath": "staticwebassets/images/cooksharp.png"
+    },
+    {
       "Id": "/workspaces/Project-CookSharp/CookSharp/wwwroot/js/site.js",
       "PackagePath": "staticwebassets/js/site.js"
     },

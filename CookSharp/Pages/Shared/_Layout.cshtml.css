@@ -46,3 +46,29 @@ button.accept-policy {
   white-space: nowrap;
   line-height: 60px;
 }
+
+/* CookSharp custom theme */
+.bg-cooksharp {
+  background-color: #dc1e1e;
+}
+
+.navbar-dark .navbar-brand,
+.navbar-dark .nav-link {
+  color: #fff;
+}
+
+.navbar-dark .nav-link:hover {
+  color: #FFD700;
+}
+
+footer {
+  background-color: #04bc29a8;
+  color: #fff;
+  padding: 1rem;
+  text-align: center;
+}
+
+footer a {
+  color: #FFD700;
+}
+
