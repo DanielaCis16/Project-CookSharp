@@ -2,3 +2,19 @@
 @model CookSharp.Pages.RecipesModel
 @{
 }
+@if (Model.SelectedRecipe != null)
+{
+    <h2>@Model.SelectedRecipe.Name</h2>
+    <p><strong>Cuisine:</strong> @Model.SelectedRecipe.Cuisine</p>
+    <p><strong>Servings:</strong> @Model.SelectedRecipe.Servings</p>
+    <p><strong>Cooking Time:</strong> @Model.SelectedRecipe.Time minutes</p>
+    <p><strong>Instructions:</strong> @Model.SelectedRecipe.Instructions</p>
+
+    <h3>Ingredients</h3>
+    <ul>
+        @foreach (var ing in Model.SelectedRecipe.Ingredients)
+        {
+            <li>@ing.Quantity @ing.Unit @ing.Name</li>
+        }
+    </ul>
+}
